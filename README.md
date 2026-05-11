@@ -17,7 +17,11 @@ After obtaining the keys, configure them on your local machine:
 
 First, install the AWS CLI according to your operating system by following the instructions at: https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions
 
-Configure your credentials (you don't need to run a command for this block, just keep this info handy for the configuration step):
+Configure your credentials :
+
+```
+aws configure --profile hcp
+```
 
 ```text
 AWS Access Key ID: <Your Access Key generated from BALSA>
